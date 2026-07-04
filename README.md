@@ -1,6 +1,6 @@
 # Virtual Brain
 
-A persistent, compounding personal knowledge base maintained by an LLM agent, inspired by Andrej Karpathy's "LLM wiki" concept. You curate sources and ask questions; the LLM writes and maintains all wiki content, cross-references, and the index — using [Ruflo](https://github.com/ruvnet/claude-flow) (`claude-flow`) for multi-agent task coordination and [Docling](https://github.com/DS4SD/docling) for converting PDFs/DOCX into markdown before ingest.
+A persistent, compounding personal knowledge base maintained by an LLM agent, inspired by [Andrej Karpathy](https://github.com/karpathy)'s "LLM wiki" concept. You curate sources and ask questions; the LLM writes and maintains all wiki content, cross-references, and the index — using [Ruflo](https://github.com/ruvnet/claude-flow) (`claude-flow`) for multi-agent task coordination and [Docling](https://github.com/DS4SD/docling) for converting PDFs/DOCX into markdown before ingest.
 
 The wiki is the codebase. The LLM is the programmer. Obsidian is the IDE.
 
