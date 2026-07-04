@@ -1,0 +1,15 @@
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.claude/settings.local.json
+.claude-flow/
+.swarm/
+*.rvf
+*.rvf.lock
+ruvector.db
+memory.db
+raw-manifest.json
+.DS_Store
+Thumbs.db
+*.tmp
+__pycache__/
+*.pyc
